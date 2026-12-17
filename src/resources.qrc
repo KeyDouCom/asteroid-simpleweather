@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>WeatherApi.js</file>
+        <file>WatchKeyboard.qml</file>
+        <file>icons/clear-day.png</file>
+        <file>icons/clear-night.png</file>
+        <file>icons/partly-cloudy-day.png</file>
+        <file>icons/partly-cloudy-night.png</file>
+        <file>icons/cloudy.png</file>
+        <file>icons/fog.png</file>
+        <file>icons/drizzle.png</file>
+        <file>icons/rain.png</file>
+        <file>icons/heavy-rain.png</file>
+        <file>icons/sleet.png</file>
+        <file>icons/snow.png</file>
+        <file>icons/thunderstorms.png</file>
+        <file>icons/thunderstorms-rain.png</file>
+    </qresource>
+</RCC>

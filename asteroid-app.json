@@ -1,0 +1,44 @@
+{
+  "id": "asteroid-simpleweather",
+  "type": "app",
+  "category": "daily",
+  "name": "SimpleWeather",
+  "author": "KeyDouCom",
+  "license": "GPL-3.0",
+  "source_url": "https://github.com/KeyDouCom/asteroid-simpleweather",
+  "version": "v1.0.0",
+  "size_kb": 77,
+  "requires_bridge": false,
+  "icon": "https://raw.githubusercontent.com/KeyDouCom/asteroid-simpleweather/main/screenshots/icon.png",
+  "description": "Clean 5-page weather app for AsteroidOS smartwatches with current conditions, 18-hour hourly forecast, 7-day outlook, detailed metrics (Feels Like, Humidity, Wind, UV Index, Sunrise/Sunset), city search, and 1-tap Auto-Locate. Powered by Open-Meteo with zero API keys — works over Watch Wi-Fi or automatically via the AsteroidSync+ BLE Bridge.",
+  "changelog": "Initial release v1.0.0 — Current, Hourly, 7-Day, Details & Settings views, bold watch-scale icons, city search, Auto-Locate, and Wi-Fi + BLE Bridge support.",
+  "screenshots": [
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-simpleweather/main/screenshots/main.png",
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-simpleweather/main/screenshots/hourly.png",
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-simpleweather/main/screenshots/7day.png",
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-simpleweather/main/screenshots/details.png",
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-simpleweather/main/screenshots/settings.png"
+  ],
+  "arch": {
+    "armv7l": {
+      "url": "https://github.com/KeyDouCom/asteroid-simpleweather/releases/download/v1.0.0/asteroid-simpleweather-armv7.tar.gz",
+      "sha256": "95e8751a0805af689e8a2598dd12911aba353dfcd0879dd78645a45cd733af90"
+    }
+  },
+  "install": {
+    "check_path": "/usr/bin/asteroid-simpleweather",
+    "systemd_user_service": "",
+    "files": [
+      {
+        "src": "asteroid-simpleweather",
+        "dest": "/usr/bin/asteroid-simpleweather",
+        "chmod": "755"
+      },
+      {
+        "src": "asteroid-simpleweather.desktop",
+        "dest": "/usr/share/applications/asteroid-simpleweather.desktop",
+        "chmod": "644"
+      }
+    ]
+  }
+}
